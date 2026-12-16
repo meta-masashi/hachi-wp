@@ -16,8 +16,8 @@
 				<?php
 				$nav_links = [
 					home_url( '/' )          => __( 'Home', 'hachi' ),
-					home_url( '/about/' )    => __( 'About', 'hachi' ),
-					home_url( '/service/' )  => __( 'Service', 'hachi' ),
+					home_url( '/about/' )    => __( 'Philosophy', 'hachi' ),
+					home_url( '/service/' )  => __( 'Business', 'hachi' ),
 					home_url( '/company/' )  => __( 'Company', 'hachi' ),
 					home_url( '/news/' )     => __( 'News', 'hachi' ),
 					home_url( '/contact/' )  => __( 'Contact', 'hachi' ),
@@ -33,8 +33,9 @@
 			</div>
 
 			<div class="footer-nav__col">
-				<p class="footer-nav__heading">Service</p>
-				<a href="<?php echo esc_url( home_url( '/service/' ) ); ?>" class="footer-nav__link">コンディション・インサイト</a>
+				<p class="footer-nav__heading">Business</p>
+				<a href="<?php echo esc_url( home_url( '/service/#development' ) ); ?>" class="footer-nav__link">製品・事業開発</a>
+				<a href="<?php echo esc_url( home_url( '/service/#condition-insight' ) ); ?>" class="footer-nav__link">コンディション・インサイト</a>
 			</div>
 
 			<div class="footer-nav__col">

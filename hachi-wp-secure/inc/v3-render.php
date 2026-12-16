@@ -33,10 +33,10 @@ function hachi_cd_contact_dark(): void {
             <?php hachi_cd_eyebrow( 'Contact' ); ?>
             <div class="cd-deco">CONTACT</div>
             <h2>お問い合わせ</h2>
-            <p>コンディション・インサイトのご相談、資料請求、取材・協業のご連絡はお問い合わせフォームよりお気軽にどうぞ。</p>
+            <p>製品開発、事業開発、専門顧問、コンディション・インサイトに関するご相談を承ります。</p>
             <div class="cd-btn-group">
                 <a class="cd-btn cd-btn--light" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>">お問い合わせフォーム <?php echo hachi_cd_arrow(); ?></a>
-                <a class="cd-btn cd-btn--ghost" href="<?php echo esc_url( home_url( '/service/' ) ); ?>">サービスを見る <?php echo hachi_cd_arrow(); ?></a>
+                <a class="cd-btn cd-btn--ghost" href="<?php echo esc_url( home_url( '/service/' ) ); ?>">事業を見る <?php echo hachi_cd_arrow(); ?></a>
             </div>
         </div>
     </section>
@@ -68,54 +68,54 @@ function hachi_cd_news_items( int $limit = 30 ): array {
 
 function hachi_v3_render_home(): void {
     ?>
-    <main id="main-content" class="cd-page cd-home">
-        <section class="cd-hero">
-            <div class="cd-container cd-hero-grid">
-                <div class="cd-hero-copy">
-                    <?php hachi_cd_eyebrow( 'Condition Insight' ); ?>
-                    <h1>変化のサインを、<br>見逃さない。</h1>
-                    <p class="cd-hero-sub">社員のコンディションの変化を、組織で早めに気づける形に。</p>
-                    <div class="cd-btn-group">
-                        <a class="cd-btn cd-btn--dark" href="<?php echo esc_url( home_url( '/service/' ) ); ?>">サービスを見る <?php echo hachi_cd_arrow(); ?></a>
-                        <a class="cd-btn cd-btn--outline" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>">お問い合わせ <?php echo hachi_cd_arrow(); ?></a>
-                    </div>
+    <main id="main-content" class="cd-page cd-home cd-brand">
+        <section class="cd-hero cd-brand-hero">
+            <div class="cd-container cd-brand-hero-inner">
+                <div class="cd-brand-kicker">HACHI Inc. / Human Knowledge &amp; Development</div>
+                <h1>身体を知ることから、<br>まだない価値をつくる。</h1>
+                <p class="cd-brand-lead">人の身体には、まだ十分に理解されていないことがある。<br>身体の専門知を、製品やサービス、社会の仕組みへ。</p>
+                <div class="cd-btn-group">
+                    <a class="cd-btn cd-btn--light" href="<?php echo esc_url( home_url( '/about/' ) ); ?>">私たちの思想</a>
+                    <a class="cd-btn cd-btn--ghost" href="<?php echo esc_url( home_url( '/service/#development' ) ); ?>">企業との取り組み</a>
                 </div>
-                <p class="cd-hero-tagline">身体の暗黙知を、再現可能な判断知へ。</p>
             </div>
-            <span class="cd-scroll">Scroll</span>
         </section>
 
-        <section class="cd-section cd-section--gray">
-            <div class="cd-container">
-                <?php hachi_cd_eyebrow( 'About' ); ?>
-                <div class="cd-deco">ABOUT</div>
-                <h2>HACHIとは</h2>
+        <section class="cd-section cd-brand-statement">
+            <div class="cd-container cd-brand-split">
+                <div><p class="cd-brand-label">PHILOSOPHY</p><h2>身体の暗黙知を、<br>再現可能な判断知へ。</h2></div>
                 <div class="cd-copy">
-                    <p>HACHIは、社員のコンディションの変化を組織で見える形にする会社です。「なんとなく不調」のサインが見えづらい構造に、状態の可視化とコンディショニング指導で向き合います。</p>
-                    <p class="cd-serif-copy">身体の専門知を、観察・記録・再現できる形にする。それが、HACHIの事業の土台にある考え方です。</p>
+                    <p>同じような不調を抱えていても、その背景は一人ひとり違う。現場で身体と向き合うほど、知識を持つことと、目の前の人に適切な判断を下すことの間には、大きな隔たりがあると感じてきました。</p>
+                    <p>HACHIは、現場で積み重ねた観察と判断を、検証し、引き継げる知識へと変えていきます。身体への理解を深めることを、新しい価値を生み出す出発点にしています。</p>
+                    <?php hachi_cd_more( home_url( '/about/' ), 'HACHIの考え方' ); ?>
                 </div>
-                <?php hachi_cd_more( home_url( '/about/' ), 'HACHIについて' ); ?>
+            </div>
+        </section>
+
+        <section class="cd-section cd-brand-business">
+            <div class="cd-container">
+                <p class="cd-brand-label">BUSINESS &amp; RESEARCH</p>
+                <h2>身体の専門性を、<br>事業の力に。</h2>
+                <p class="cd-copy">身体に関わる製品やサービスの開発に、現場の専門知識を組み込みます。研究開発の段階から、利用する人の視点で価値を考え、実証を重ねます。</p>
+                <div class="cd-brand-grid">
+                    <article><h3>製品・事業開発</h3><p>身体に関する課題設定、製品の仕様検討、現場での検証設計を通じ、新しい事業や製品の開発をご支援します。</p></article>
+                    <article><h3>身体知の研究・技術開発</h3><p>専門家が何を観察し、どう判断するのか。判断の過程を整理し、AIやデジタル技術で扱える形にする研究開発に取り組んでいます。</p></article>
+                    <article><h3>現場実践</h3><p>企業や個人のコンディショニング支援を通じ、身体の変化を観察し、実践から新たな知見を蓄積します。</p></article>
+                </div>
+                <?php hachi_cd_more( home_url( '/service/' ), '事業と取り組み' ); ?>
             </div>
         </section>
 
         <section class="cd-section">
-            <div class="cd-container">
-                <?php hachi_cd_eyebrow( 'Service' ); ?>
-                <div class="cd-deco">SERVICE</div>
-                <h2>状態を、見える形にする。</h2>
+            <div class="cd-container cd-brand-split">
+                <div><p class="cd-brand-label">FOUNDER</p><h2>現場から、<br>考え続ける。</h2></div>
                 <div class="cd-copy">
-                    <p>人は突然、不調になるのではありません。疲れや集中の変化は、じわじわと積み重なります。コンディション・インサイトは、そのサインを4つのステップで組織に見える形にします。</p>
+                    <p>代表の佐々木は、アスレティックトレーナーとして14年間、身体評価と運動指導に携わってきました。専門職教育、ジム経営、法人へのコンディショニング支援を通じて、一人の専門家の経験を、より多くの人に届く仕組みに変えることを目指しています。</p>
+                    <p class="cd-brand-signature">株式会社HACHI 代表取締役　佐々木 譲崇</p>
+                    <?php hachi_cd_more( home_url( '/about/#founder' ), '代表の考え' ); ?>
                 </div>
-                <div class="cd-step-grid cd-step-grid--compact">
-                    <div class="cd-step-compact"><span>01</span><p>状態の可視化</p></div>
-                    <div class="cd-step-compact"><span>02</span><p>背景の仮説整理</p></div>
-                    <div class="cd-step-compact"><span>03</span><p>コンディショニング介入</p></div>
-                    <div class="cd-step-compact"><span>04</span><p>変化の確認</p></div>
-                </div>
-                <?php hachi_cd_more( home_url( '/service/' ), 'サービス詳細' ); ?>
             </div>
         </section>
-
         <?php hachi_cd_contact_dark(); ?>
     </main>
     <?php
@@ -123,46 +123,61 @@ function hachi_v3_render_home(): void {
 
 function hachi_v3_render_about(): void {
     ?>
-    <main id="main-content" class="cd-page">
+    <main id="main-content" class="cd-page cd-brand">
         <section class="cd-page-hero">
             <div class="cd-container">
-                <?php hachi_cd_eyebrow( 'About' ); ?>
-                <h1>HACHIとは</h1>
-                <p class="cd-page-lead">身体の専門知を、属人化させない。<br>HACHIは、観察・記録・再現できる判断知へと変換することを事業の土台に置いています。</p>
+                <p class="cd-brand-label">PHILOSOPHY</p>
+                <h1>身体の暗黙知を、<br>再現可能な判断知へ。</h1>
+                <p class="cd-page-lead">人の身体を理解する。その理解を、一人の専門家の経験に留めることなく、社会に活かしていく。それがHACHIの原点です。</p>
             </div>
         </section>
-
         <section class="cd-section">
             <div class="cd-container cd-narrow">
-                <h2>「なんとなく不調」を、組織で扱える形に。</h2>
-                <p>多くの中小企業では、社員の身体の不調が「個人の問題」として扱われ、見えないまま進行します。HACHIは、社員のコンディションの変化を組織で見える形にし、本人と管理職が早めに動けるきっかけをつくります。</p>
-                <p>私たちが大切にするのは、決めつけではありません。状態を観察し、傾向を整理し、次に確認すべきことを明らかにする。その積み重ねを、再現できる形で残していくことです。</p>
-                <div class="cd-thesis"><p>身体の専門知を、観察・記録・再現できる形にする。それが、HACHIの事業の土台にある考え方です。</p></div>
+                <h2>身体に向き合うことから始まった。</h2>
+                <p>身体の状態は、生活や仕事、過去の経験によって変わります。知識だけでは捉え切れない変化を、観察し、確かめ、また考える。現場での積み重ねが、HACHIの礎になっています。</p>
+                <p>専門家によって判断の質が異なるという課題に向き合い、考え方や観察の根拠を残し、検証できるようにする。そこから、身体に関わる製品やサービスの可能性を広げたいと考えています。</p>
+                <h2>技術は、専門性を届けるためにある。</h2>
+                <p>AIやデジタル技術は、知識を広く届けるための手段です。技術にどのような知識を組み込み、何を判断できるのか。現場で確かめながら、技術の役割を考えます。</p>
             </div>
         </section>
-
-        <section class="cd-section cd-section--gray">
-            <div class="cd-container cd-narrow">
-                <?php hachi_cd_eyebrow( 'Values' ); ?>
-                <h2>私たちの姿勢</h2>
-                <div class="cd-values">
-                    <article><span>01</span><div><h3>観察する</h3><p>結論を急がず、身体・睡眠・集中・疲労の状態を丁寧に観る。</p></div></article>
-                    <article><span>02</span><div><h3>構造化する</h3><p>個別の訴えを、組織全体の傾向として整理し、判断できる情報に変える。</p></div></article>
-                    <article><span>03</span><div><h3>再現できる形にする</h3><p>属人的な勘に閉じず、誰が見ても辿れる記録として残す。</p></div></article>
+        <section id="founder" class="cd-section cd-section--gray">
+            <div class="cd-container cd-brand-split">
+                <div><p class="cd-brand-label">FOUNDER</p><h2>佐々木 譲崇</h2><p>代表取締役 / アスレティックトレーナー</p></div>
+                <div class="cd-copy"><h3 class="cd-brand-founder-title">一人の経験を、次の人のために。</h3>
+                    <p>14年間のトレーナー実務、6年間の専門職教育、4年間のジム経営を経験してきました。身体に触れ、動きを観察し、経過を確かめる。その中で得た知識を、多くの人が活用できる形にしていくことに取り組んでいます。</p>
+                    <p>身体への理解とサービスの品質を追求しながら、企業との製品開発や事業開発にもその専門性を活かしていきます。</p>
                 </div>
             </div>
         </section>
+        <?php hachi_cd_contact_dark(); ?>
     </main>
     <?php
 }
 
 function hachi_v3_render_service(): void {
     ?>
-    <main id="main-content" class="cd-page">
-        <section class="cd-page-hero">
+    <main id="main-content" class="cd-page cd-brand">
+        <section class="cd-page-hero" id="development">
+            <div class="cd-container">
+                <p class="cd-brand-label">BUSINESS</p>
+                <h1>身体の専門性を、事業の力に。</h1>
+                <p class="cd-page-lead">身体に関わる製品やサービスを開発する企業へ。専門領域の知識を事業開発に活かすため、課題設定から実証までご一緒します。</p>
+            </div>
+        </section>
+        <section class="cd-section cd-section--flush">
+            <div class="cd-container">
+                <div class="cd-brand-grid">
+                    <article><h3>製品開発・専門顧問</h3><p>身体の構造・動作・コンディショニングを踏まえた要件整理、仕様への助言、利用場面の検討。</p></article>
+                    <article><h3>事業開発・実証設計</h3><p>顧客課題の仮説、身体評価の観点、現場で確かめる指標を整理し、実証計画と改善案を設計。</p></article>
+                    <article><h3>判断知・AI開発</h3><p>専門家の判断過程の整理、評価ルールと例外条件の設計、AI提案の妥当性検証を支援。</p></article>
+                </div>
+                <div class="cd-copy cd-brand-engagement"><h2>プロジェクトの進め方</h2><p>最初に対象製品と顧客課題を確認し、検証する範囲、成果物、契約条件を個別に決定します。開発後の評価や判断ルールの継続的な改善もご相談いただけます。</p><?php hachi_cd_more( home_url( '/contact/' ), '共同開発・専門顧問のご相談' ); ?></div>
+            </div>
+        </section>
+        <section class="cd-section cd-section--gray" id="condition-insight">
             <div class="cd-container">
                 <?php hachi_cd_eyebrow( 'Condition Insight' ); ?>
-                <h1>状態を、見える形にする。</h1>
+                <h2>状態を、見える形にする。</h2>
                 <p class="cd-page-lead">コンディション・インサイトは、社員の身体・睡眠・集中・疲労の傾向を組織で見える形にし、現場のコンディショニング指導までを一貫して支えるサービスです。</p>
             </div>
         </section>
@@ -217,7 +232,7 @@ function hachi_v3_render_company(): void {
                         <tr><th>設立</th><td>2022年3月25日</td></tr>
                         <tr><th>資本金</th><td>100万円</td></tr>
                         <tr><th>所在地</th><td>〒180-0004 東京都武蔵野市吉祥寺本町 1-13-2 5F</td></tr>
-                        <tr><th>事業内容</th><td>コンディション・インサイトの提供<br>身体領域の専門知の構造化・判断支援に関する研究開発</td></tr>
+                        <tr><th>事業内容</th><td>身体領域の専門知を活かした製品開発・事業開発支援<br>身体領域の専門知の構造化・判断支援に関する研究開発<br>コンディション・インサイトの提供</td></tr>
                         <tr><th>お問い合わせ</th><td><a href="<?php echo esc_url( home_url( '/contact/' ) ); ?>">お問い合わせフォーム</a></td></tr>
                     </tbody>
                 </table>
@@ -239,7 +254,7 @@ function hachi_v3_render_contact(): void {
 
         <section class="cd-section cd-section--flush">
             <div class="cd-container cd-form-wrap">
-                <p>コンディション・インサイトのご相談、サービス資料の請求、取材・協業のご連絡は、下記フォームよりお気軽にお問い合わせください。</p>
+                <p>共同開発・専門顧問、コンディション・インサイト、取材などのご相談は、下記フォームからお知らせください。</p>
 
                 <div id="form-success" class="form-success cd-form-success" role="status" aria-live="polite" tabindex="-1">
                     <strong>お問い合わせを受け付けました。</strong><br>
@@ -248,7 +263,27 @@ function hachi_v3_render_contact(): void {
 
                 <form id="contact-form" class="cd-form" novalidate aria-label="お問い合わせフォーム">
                     <?php wp_nonce_field( 'hachi_nonce', 'contact_nonce' ); ?>
-                    <input type="hidden" name="contact_cat" value="コンディション・インサイトのご相談">
+                    <div class="cd-field">
+                        <label for="contact-cat">ご相談の種類 <span>必須</span></label>
+                        <select id="contact-cat" name="contact_cat" required>
+                            <?php
+                            $contact_categories = function_exists( 'hachi_get_contact_categories' ) ? hachi_get_contact_categories() : [];
+                            if ( $contact_categories ) :
+                                foreach ( [ 'development', 'advisory', 'reboot_docs', 'media', 'recruit', 'general' ] as $category_key ) :
+                                    if ( empty( $contact_categories[ $category_key ]['label'] ) ) { continue; }
+                                    $category_label = $contact_categories[ $category_key ]['label'];
+                                    ?>
+                                    <option value="<?php echo esc_attr( $category_label ); ?>"><?php echo esc_html( $category_label ); ?></option>
+                                    <?php
+                                endforeach;
+                            else :
+                                ?>
+                                <option value="コンディション・インサイトのご相談">コンディション・インサイトのご相談</option>
+                                <?php
+                            endif;
+                            ?>
+                        </select>
+                    </div>
                     <input type="hidden" name="contact_timeline" value="">
                     <div class="cd-honeypot" aria-hidden="true">
                         <label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label>

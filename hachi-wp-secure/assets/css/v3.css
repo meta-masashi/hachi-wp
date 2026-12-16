@@ -1033,3 +1033,46 @@ body::before,
     font-size: .88rem;
   }
 }
+
+
+/* HACHI brand direction — retain existing WordPress page and form behavior. */
+:root {
+  --cd-ink: #000026;
+  --cd-accent: #26345c;
+  --cd-accent-hover: #14143a;
+  --cd-footer: #000026;
+  --cd-body: #45454e;
+}
+.cd-brand { --cd-gray: #f5f5f7; }
+.cd-brand p { font-size: 1rem; line-height: 2; }
+.cd-brand h2 { font-size: clamp(1.8rem, 3.1vw, 2.7rem); line-height: 1.6; font-weight: 400; }
+.cd-brand-hero { background: #000026; color: #fff; min-height: 88vh; min-height: 88svh; padding: 160px 0 112px; }
+.cd-brand-hero-inner { width: 100%; }
+.cd-brand-kicker, .cd-brand-label { font-family: var(--cd-mont); font-size: .875rem !important; font-weight: 500; letter-spacing: .12em; margin-bottom: 26px !important; line-height: 1.5 !important; }
+.cd-brand-kicker { color: #c0c3d4; }
+.cd-brand .cd-brand-label { color: #53576a; }
+.cd-brand-hero h1 { color: #fff; font-size: clamp(2.2rem, 5.4vw, 4.3rem); line-height: 1.55; font-weight: 300; letter-spacing: .01em; }
+.cd-brand-hero .cd-brand-lead { color: #ecedf4; margin-top: 32px; font-size: clamp(1rem, 1.6vw, 1.2rem); line-height: 2 !important; }
+.cd-brand .cd-btn { border-radius: 2px; font-size: .95rem; min-height: 52px; }
+.cd-brand .cd-more { font-size: .95rem; }
+.cd-brand-split { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(36px, 8vw, 100px); align-items: start; }
+.cd-brand-statement { padding: 124px 0; }
+.cd-brand-business { background: #f5f5f7; }
+.cd-brand-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 34px; margin-top: 46px; }
+.cd-brand-grid article { padding-top: 28px; border-top: 1px solid #a7a7b3; }
+.cd-brand-grid h3, .cd-brand-founder-title { font-family: var(--cd-serif); font-size: 1.28rem; line-height: 1.65; margin-bottom: 16px; }
+.cd-brand-signature { margin-top: 32px !important; color: #000026 !important; }
+.cd-brand-engagement { margin-top: 60px; }
+.cd-brand #development, .cd-brand #condition-insight, .cd-brand #founder { scroll-margin-top: calc(var(--cd-header-h) + 18px); }
+.cd-brand .cd-contact-dark { background: #000026; }
+.cd-brand .cd-contact-dark p { color: #e0e0ed; }
+.cd-brand .cd-contact-dark .cd-deco { display: none; }
+.cd-brand a:focus-visible, .cd-brand button:focus-visible { outline: 2px solid #697caf; outline-offset: 4px; }
+@media (max-width: 760px) {
+  .cd-brand-hero { min-height: 76svh; padding: 126px 0 80px; }
+  .cd-brand-hero h1 { font-size: clamp(1.85rem, 6.7vw, 3rem); }
+  .cd-brand-hero .cd-brand-lead br { display: none; }
+  .cd-brand-split, .cd-brand-grid { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+  .cd-brand-grid { margin-top: 30px; }
+  .cd-brand-statement { padding: 76px 0; }
+}

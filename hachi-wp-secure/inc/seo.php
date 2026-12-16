@@ -28,7 +28,7 @@ add_filter( 'document_title_parts', function ( array $title ): array {
     }
 
     if ( is_front_page() ) {
-        $title['title'] = 'HACHI | 身体の暗黙知を、再現可能な判断知へ。';
+        $title['title'] = 'HACHI | 身体を知ることから、まだない価値をつくる。';
         unset( $title['tagline'] );
         return $title;
     }
@@ -44,7 +44,7 @@ add_filter( 'document_title_parts', function ( array $title ): array {
     }
 
     if ( is_page( 'service' ) || ( is_page() && get_post_field( 'post_name', get_the_ID() ) === 'service' ) ) {
-        $title['title'] = 'サービス｜コンディション・インサイト | HACHI';
+        $title['title'] = '事業｜製品・事業開発、コンディション・インサイト | HACHI';
         return $title;
     }
 
@@ -84,7 +84,7 @@ function hachi_output_seo_meta(): void {
     // --- 基本情報の収集 ---
     $site_name    = get_bloginfo( 'name' ) ?: 'HACHI';
     $site_url     = home_url( '/' );
-    $default_desc = '株式会社HACHIは、社員のコンディションの変化を組織で見える形にする会社です。コンディション・インサイトを提供しています。';
+    $default_desc = '株式会社HACHIは、身体の専門知識を起点に、製品開発・事業開発支援、専門知の構造化とAI活用の研究開発、コンディショニング支援に取り組む会社です。';
     $default_img  = HACHI_THEME_URI . '/assets/og-image.png';
 
     // ページ種別ごとの description / OGP 画像 / canonical / robots
@@ -96,20 +96,20 @@ function hachi_output_seo_meta(): void {
     $og_title    = get_bloginfo( 'name' );
 
     if ( is_front_page() ) {
-        $og_title    = 'HACHI | 身体の暗黙知を、再現可能な判断知へ。';
-        $description = '経験と勘で動く現場を、組織が引き継げる判断の体系に変える。社員の身体・睡眠・集中・疲労を、観察できる材料にします。';
+        $og_title    = 'HACHI | 身体を知ることから、まだない価値をつくる。';
+        $description = '株式会社HACHIは、身体の専門知識を起点に、製品開発・事業開発支援、専門知の構造化とAI活用の研究開発、コンディショニング支援に取り組む会社です。';
     } elseif ( is_page( 'service' ) || ( is_page() && get_post_field( 'post_name', get_the_ID() ) === 'service' ) ) {
-        $og_title    = 'サービス｜コンディション・インサイト | HACHI';
-        $description = '社員の状態変化のサインを、組織として早めにつかむ。コンディション・インサイトで、状態の可視化から現場のコンディショニング指導までを支えます。';
+        $og_title    = '事業｜製品・事業開発、コンディション・インサイト | HACHI';
+        $description = '身体の専門知識を活かした製品・事業開発支援、専門顧問、判断知の研究開発、コンディション・インサイトをご紹介します。';
     } elseif ( is_page( 'company' ) || ( is_page() && get_post_field( 'post_name', get_the_ID() ) === 'company' ) ) {
         $og_title    = '会社概要｜株式会社HACHI（吉祥寺）';
-        $description = '株式会社HACHI｜2022年3月設立、代表取締役社長 佐々木譲崇。東京都武蔵野市吉祥寺本町を拠点に、社員のコンディションを組織で見える形にする事業を展開しています。';
+        $description = '株式会社HACHI｜2022年3月設立、代表取締役社長 佐々木譲崇。東京都武蔵野市吉祥寺本町を拠点に、身体の専門知識を起点に研究開発と事業支援を行っています。';
     } elseif ( is_page( 'about' ) || ( is_page() && get_post_field( 'post_name', get_the_ID() ) === 'about' ) ) {
         $og_title    = 'About｜身体の暗黙知を、再現可能な判断知へ。 | HACHI';
         $description = '身体の暗黙知を、再現可能な判断知へ。身体の専門知を、観察・記録・再現できる形にするHACHIの思想をご紹介します。';
     } elseif ( is_page( 'contact' ) || ( is_page() && get_post_field( 'post_name', get_the_ID() ) === 'contact' ) ) {
         $og_title    = 'お問い合わせ | HACHI';
-        $description = 'コンディション・インサイトについてのお問い合わせはこちらから。';
+        $description = '製品開発・事業開発、専門顧問、コンディション・インサイトについてのお問い合わせはこちらから。';
         $robots      = 'noindex, follow';
     } elseif ( is_singular( 'hachi_news' ) ) {
         $og_title = get_the_title();
@@ -241,8 +241,8 @@ add_action( 'template_redirect', function (): void {
     header( 'X-Robots-Tag: all' );
     echo "# HACHI Inc. (株式会社HACHI)\n\n";
     echo "> 身体の暗黙知を、再現可能な判断知へ。身体領域の専門知を、観察・記録・再現できる判断知へ変換する会社です。\n\n";
-    echo "HACHI is a Japanese company based in Kichijoji, Tokyo, helping organizations structure condition observations into reusable decision knowledge. ";
-    echo "Founded in March 2022 by Masashi Sasaki, HACHI provides Condition Insight for organizations.\n\n";
+    echo "HACHI is a Japanese company based in Kichijoji, Tokyo, turning practical knowledge of the human body into reusable decision knowledge, product development, and business development support. ";
+    echo "Founded in March 2022 by Masashi Sasaki, HACHI provides Condition Insight for organizations and supports product and business development.\n\n";
 
     echo "## 主要情報\n";
     echo "- 会社名: 株式会社HACHI / HACHI Inc.\n";

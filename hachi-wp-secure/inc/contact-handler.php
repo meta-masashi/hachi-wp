@@ -38,6 +38,16 @@ function hachi_get_contact_categories(): array {
             'ga4_event' => 'condition_insight_inquiry',
             'emoji'     => ':page_facing_up:',
         ],
+        'development'  => [
+            'label'     => '製品・事業開発のご相談',
+            'ga4_event' => 'contact_form_submit',
+            'emoji'     => ':handshake:',
+        ],
+        'advisory'     => [
+            'label'     => '専門顧問のご相談',
+            'ga4_event' => 'contact_form_submit',
+            'emoji'     => ':handshake:',
+        ],
         'media'        => [
             'label'     => '取材・メディア',
             'ga4_event' => 'media_inquiry',
@@ -63,7 +73,7 @@ function hachi_get_contact_categories(): array {
     // v2 マイグレーション: media / recruit が未登録の古いデータに自動追加
     // （旧バージョンで保存された 3カテゴリー設定の自動移行）
     $migrated = false;
-    foreach ( [ 'media', 'recruit', 'pace_demo', 'reboot_docs', 'general' ] as $required_key ) {
+    foreach ( [ 'media', 'recruit', 'pace_demo', 'reboot_docs', 'general', 'development', 'advisory' ] as $required_key ) {
         if ( ! isset( $stored[ $required_key ] ) && isset( $defaults[ $required_key ] ) ) {
             $stored[ $required_key ] = $defaults[ $required_key ];
             $migrated = true;

@@ -90,7 +90,7 @@ function hachi_schema_organization(): array {
             'height' => 80,
         ],
         'image'         => $base . '/wp-content/themes/hachi-wp-secure/assets/og-image.png',
-        'description'   => '株式会社HACHIは、社員のコンディションの変化を組織で見える形にする会社です。コンディション・インサイトを提供しています。',
+        'description'   => '株式会社HACHIは、身体の専門知識を起点に、製品開発・事業開発支援、専門知の構造化とAI活用の研究開発、コンディショニング支援に取り組む会社です。',
         'slogan'        => '身体の暗黙知を、再現可能な判断知へ。',
         'foundingDate'  => '2022-03-25',
         'founder'       => [
@@ -249,7 +249,7 @@ function hachi_schema_faq(): array {
     $faqs = [
         [
             'question' => '株式会社HACHIはどんな会社ですか？',
-            'answer'   => '株式会社HACHIは、2022年3月に設立された、社員のコンディションの変化を組織で見える形にする会社です。東京都武蔵野市吉祥寺を拠点に、コンディション・インサイトを提供しています。代表取締役社長は佐々木譲崇。',
+            'answer'   => '株式会社HACHIは2022年3月設立。身体の専門知識を活かした製品・事業開発支援、研究開発、コンディション・インサイトの提供に取り組む会社です。代表取締役社長は佐々木譲崇。',
         ],
         [
             'question' => 'コンディション・インサイトとはどのようなサービスですか？',
@@ -381,5 +381,5 @@ function hachi_get_page_description(): string {
             return wp_strip_all_tags( $excerpt );
         }
     }
-    return '株式会社HACHIは、社員のコンディションの変化を組織で見える形にする会社です。コンディション・インサイトを提供しています。';
+    return '株式会社HACHIは、身体の専門知識を起点に、製品開発・事業開発支援、専門知の構造化とAI活用の研究開発、コンディショニング支援に取り組む会社です。';
 }
